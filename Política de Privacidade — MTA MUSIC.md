@@ -43,4 +43,4 @@ O uso deve respeitar as regras de idade do Discord e a legislação aplicável.
 Esta política poderá ser atualizada.
 
 ## 8. Contato
-Solicitações relacionadas à privacidade: [INSIRA SEU E-MAIL DE CONTATO].
+Solicitações relacionadas à privacidade: [LEONEMATHEUSWS@GMAIL.COM].
